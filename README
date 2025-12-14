@@ -2,5 +2,5 @@ SimpleGit Ruby Library
 ======================
 HELLO! WORLD!
 This library calls git commands and returns the output.
-
+Changed to check the new branch!
 Author : Scott Chacon
